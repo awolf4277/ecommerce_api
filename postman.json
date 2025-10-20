@@ -1,0 +1,76 @@
+{
+  "info": {
+    "_postman_id": "8e42e6f7-6d58-4cbe-a4da-8b47c8415c32",
+    "name": "Ecommerce API (Localhost)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://127.0.0.1:5000/health", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["health"] }
+      }
+    },
+    {
+      "name": "List Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://127.0.0.1:5000/api/products", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["api", "products"] }
+      }
+    },
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"Desk Mat\",\n    \"price\": 19.99,\n    \"description\": \"XL anti-slip mat\",\n    \"image_filename\": \"deskmate.png\"\n}"
+        },
+        "url": { "raw": "http://127.0.0.1:5000/api/products", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["api", "products"] }
+      }
+    },
+    {
+      "name": "Upload Product Image",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        },
+        "url": { "raw": "http://127.0.0.1:5000/api/products/upload", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["api", "products", "upload"] }
+      }
+    },
+    {
+      "name": "List Users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://127.0.0.1:5000/api/users", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["api", "users"] }
+      }
+    },
+    {
+      "name": "Create User",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n    \"email\": \"newuser@example.com\"\n}" },
+        "url": { "raw": "http://127.0.0.1:5000/api/users", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["api", "users"] }
+      }
+    },
+    {
+      "name": "List Orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://127.0.0.1:5000/api/orders", "protocol": "http", "host": ["127.0.0.1"], "port": "5000", "path": ["api", "orders"] }
+      }
+    }
+  ]
+}
